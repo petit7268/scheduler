@@ -10,7 +10,8 @@
       "justMyCode": true,
       "python": "${workspaceFolder}/.venv/bin/python",
       "env": {
-        "PYTHONUNBUFFERED": "1"
+        "PYTHONUNBUFFERED": "1",
+        "DISPLAY": ":99"
       }
     }
   ]
